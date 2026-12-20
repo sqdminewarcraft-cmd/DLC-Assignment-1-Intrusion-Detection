@@ -1,0 +1,13 @@
+# Colab already provides the Google Drive integration. This list covers the
+# notebook's scientific Python dependencies; use the recorded runtime for exact replay.
+numpy
+pandas==2.2.3
+scikit-learn==1.6.1
+torch>=2.0
+matplotlib
+seaborn
+pyarrow
+psutil
+joblib
+threadpoolctl
+jupyter

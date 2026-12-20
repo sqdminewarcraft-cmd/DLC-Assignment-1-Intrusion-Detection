@@ -1,0 +1,3 @@
+model,params,validation_PR_AUC,train_time_s,inference_ms_per_1000
+Logistic Regression,{'C': 10.0},0.055925641491317346,11.938143050000008,0.4115965000437427
+Random Forest,"{'max_depth': 16, 'min_samples_leaf': 4}",0.08837230189611747,32.21662778099994,33.27905449998525

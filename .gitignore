@@ -1,0 +1,22 @@
+# Raw input data and local data copies
+data/*.zip
+data/*.parquet
+data/*.csv
+data/*.pcap
+data/*.pcapng
+!data/README.md
+
+# Python environments and local caches
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ipynb_checkpoints/
+.env
+.env.*
+.DS_Store
+Thumbs.db
+
+# Generated experiment directories (the original result archives are tracked)
+DLC_AS1_results/
+DLC_AS1_Part_D_results/

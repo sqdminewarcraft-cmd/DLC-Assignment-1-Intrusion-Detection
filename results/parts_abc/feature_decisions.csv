@@ -1,0 +1,78 @@
+feature,decision,reason,abs_target_correlation,max_abs_capture_day_correlation,review_flag
+Protocol,KEEP,Numeric flow behavior available at inference; no direct identifier,0.3912858445827299,0.1159037576615145,False
+Flow Duration,KEEP,Numeric flow behavior available at inference; no direct identifier,0.3960823371210275,0.25589724884191023,False
+Total Fwd Packets,KEEP,Numeric flow behavior available at inference; no direct identifier,0.008030232524813993,0.008845946772427381,False
+Total Backward Packets,KEEP,Numeric flow behavior available at inference; no direct identifier,0.009744214541607954,0.008278589226776928,False
+Fwd Packets Length Total,KEEP,Numeric flow behavior available at inference; no direct identifier,0.04730214472354516,0.008989866122289003,False
+Bwd Packets Length Total,KEEP,Numeric flow behavior available at inference; no direct identifier,0.0012457439884482372,0.0093138038516248,False
+Fwd Packet Length Max,KEEP,Numeric flow behavior available at inference; no direct identifier,0.05178364788662507,0.04630427688343425,False
+Fwd Packet Length Min,KEEP,Numeric flow behavior available at inference; no direct identifier,0.13040505031119468,0.05402018147991883,False
+Fwd Packet Length Mean,KEEP,Numeric flow behavior available at inference; no direct identifier,0.08098262267769285,0.0802882374145869,False
+Fwd Packet Length Std,KEEP,Numeric flow behavior available at inference; no direct identifier,0.027857253065713895,0.05544626959334706,False
+Bwd Packet Length Max,KEEP,Numeric flow behavior available at inference; no direct identifier,0.7263352017470673,0.23416147445445343,False
+Bwd Packet Length Min,KEEP,Numeric flow behavior available at inference; no direct identifier,0.3091229663306667,0.09437380955913797,False
+Bwd Packet Length Mean,KEEP,Numeric flow behavior available at inference; no direct identifier,0.7385496098933265,0.23656484241159034,False
+Bwd Packet Length Std,KEEP,Numeric flow behavior available at inference; no direct identifier,0.7291445513107676,0.23405636976374578,False
+Flow Bytes/s,KEEP,Numeric flow behavior available at inference; no direct identifier,0.026748170353472964,0.0020689204167405727,False
+Flow Packets/s,KEEP,Numeric flow behavior available at inference; no direct identifier,0.0749077149988759,0.01220647311254144,False
+Flow IAT Mean,KEEP,Numeric flow behavior available at inference; no direct identifier,0.30278580144367345,0.16346909856323716,False
+Flow IAT Std,KEEP,Numeric flow behavior available at inference; no direct identifier,0.5232578837729939,0.291128940106407,False
+Flow IAT Max,KEEP,Numeric flow behavior available at inference; no direct identifier,0.5789162175018775,0.3262376544902352,False
+Flow IAT Min,KEEP,Numeric flow behavior available at inference; no direct identifier,0.024867476347328624,0.02996780662203607,False
+Fwd IAT Total,KEEP,Numeric flow behavior available at inference; no direct identifier,0.3976226358653208,0.2580248585734006,False
+Fwd IAT Mean,KEEP,Numeric flow behavior available at inference; no direct identifier,0.2730547176695482,0.16564289937984303,False
+Fwd IAT Std,KEEP,Numeric flow behavior available at inference; no direct identifier,0.6028461619317761,0.3412206521225421,False
+Fwd IAT Max,KEEP,Numeric flow behavior available at inference; no direct identifier,0.57777458051417,0.32709957901899744,False
+Fwd IAT Min,KEEP,Numeric flow behavior available at inference; no direct identifier,0.020417257885227406,0.03199080921050018,False
+Bwd IAT Total,KEEP,Numeric flow behavior available at inference; no direct identifier,0.04035027796851443,0.09839870761105908,False
+Bwd IAT Mean,KEEP,Numeric flow behavior available at inference; no direct identifier,0.04550215829779869,0.06183145139822365,False
+Bwd IAT Std,KEEP,Numeric flow behavior available at inference; no direct identifier,0.2429410605459618,0.18772004848686996,False
+Bwd IAT Max,KEEP,Numeric flow behavior available at inference; no direct identifier,0.19363161828003134,0.16023019576636316,False
+Bwd IAT Min,KEEP,Numeric flow behavior available at inference; no direct identifier,0.03583665877434404,0.02338277637861815,False
+Fwd PSH Flags,KEEP,Numeric flow behavior available at inference; no direct identifier,0.08341883024259052,0.010139096420412521,False
+Bwd PSH Flags,DROP,Constant or >=99.9% dominant value in Train only,,,
+Fwd URG Flags,DROP,Constant or >=99.9% dominant value in Train only,,,
+Bwd URG Flags,DROP,Constant or >=99.9% dominant value in Train only,,,
+Fwd Header Length,KEEP,Numeric flow behavior available at inference; no direct identifier,0.006668351667019879,0.011815037429886202,False
+Bwd Header Length,KEEP,Numeric flow behavior available at inference; no direct identifier,0.009192049855733112,0.010349287517974589,False
+Fwd Packets/s,KEEP,Numeric flow behavior available at inference; no direct identifier,0.06429708564809704,0.010328191139526113,False
+Bwd Packets/s,KEEP,Numeric flow behavior available at inference; no direct identifier,0.07197445486067872,0.02685074864196519,False
+Packet Length Min,KEEP,Numeric flow behavior available at inference; no direct identifier,0.30794302404779134,0.09201663440410841,False
+Packet Length Max,KEEP,Numeric flow behavior available at inference; no direct identifier,0.6749717586549825,0.2437785226926936,False
+Packet Length Mean,KEEP,Numeric flow behavior available at inference; no direct identifier,0.6693037652283971,0.23870544277817377,False
+Packet Length Std,KEEP,Numeric flow behavior available at inference; no direct identifier,0.6928410324835275,0.24903874154511904,False
+Packet Length Variance,KEEP,Numeric flow behavior available at inference; no direct identifier,0.6150306830516371,0.2250212254583077,False
+FIN Flag Count,KEEP,Numeric flow behavior available at inference; no direct identifier,0.34209162439988144,0.23110488917812674,False
+SYN Flag Count,KEEP,Numeric flow behavior available at inference; no direct identifier,0.08341883024259052,0.010139096420412521,False
+RST Flag Count,DROP,Constant or >=99.9% dominant value in Train only,,,
+PSH Flag Count,KEEP,Numeric flow behavior available at inference; no direct identifier,0.005123931716362929,0.0675869962251809,False
+ACK Flag Count,KEEP,Numeric flow behavior available at inference; no direct identifier,0.24636036596254646,0.09959081660040128,False
+URG Flag Count,KEEP,Numeric flow behavior available at inference; no direct identifier,0.15584342281484648,0.0856326259754735,False
+CWE Flag Count,DROP,Constant or >=99.9% dominant value in Train only,,,
+ECE Flag Count,DROP,Constant or >=99.9% dominant value in Train only,,,
+Down/Up Ratio,KEEP,Numeric flow behavior available at inference; no direct identifier,0.12080525820267428,0.1274200028354327,False
+Avg Packet Size,KEEP,Numeric flow behavior available at inference; no direct identifier,0.669396496805925,0.23975563720553103,False
+Avg Fwd Segment Size,KEEP,Numeric flow behavior available at inference; no direct identifier,0.08098262267769285,0.0802882374145869,False
+Avg Bwd Segment Size,KEEP,Numeric flow behavior available at inference; no direct identifier,0.7385496098933265,0.23656484241159034,False
+Fwd Avg Bytes/Bulk,DROP,Constant or >=99.9% dominant value in Train only,,,
+Fwd Avg Packets/Bulk,DROP,Constant or >=99.9% dominant value in Train only,,,
+Fwd Avg Bulk Rate,DROP,Constant or >=99.9% dominant value in Train only,,,
+Bwd Avg Bytes/Bulk,DROP,Constant or >=99.9% dominant value in Train only,,,
+Bwd Avg Packets/Bulk,DROP,Constant or >=99.9% dominant value in Train only,,,
+Bwd Avg Bulk Rate,DROP,Constant or >=99.9% dominant value in Train only,,,
+Subflow Fwd Packets,KEEP,Numeric flow behavior available at inference; no direct identifier,0.008030232524813993,0.008845946772427381,False
+Subflow Fwd Bytes,KEEP,Numeric flow behavior available at inference; no direct identifier,0.04730214472354516,0.008989866122289003,False
+Subflow Bwd Packets,KEEP,Numeric flow behavior available at inference; no direct identifier,0.009744214541607954,0.008278589226776928,False
+Subflow Bwd Bytes,KEEP,Numeric flow behavior available at inference; no direct identifier,0.0012442091020526305,0.009311872546552503,False
+Init Fwd Win Bytes,KEEP,Numeric flow behavior available at inference; no direct identifier,0.09211642792632597,0.13472439011728582,False
+Init Bwd Win Bytes,KEEP,Numeric flow behavior available at inference; no direct identifier,0.10230856280870775,0.06390939704328051,False
+Fwd Act Data Packets,KEEP,Numeric flow behavior available at inference; no direct identifier,0.00909415074104732,0.005588281157811807,False
+Fwd Seg Size Min,KEEP,Numeric flow behavior available at inference; no direct identifier,0.10694551917378683,0.18106669605253087,False
+Active Mean,KEEP,Numeric flow behavior available at inference; no direct identifier,0.038877471627276755,0.02254225595770324,False
+Active Std,KEEP,Numeric flow behavior available at inference; no direct identifier,0.011550615347905803,0.023884766574380954,False
+Active Max,KEEP,Numeric flow behavior available at inference; no direct identifier,0.0029124192852993205,0.006129942903855527,False
+Active Min,KEEP,Numeric flow behavior available at inference; no direct identifier,0.04266301884308428,0.0339595707508196,False
+Idle Mean,KEEP,Numeric flow behavior available at inference; no direct identifier,0.5773554385582171,0.3424109742524068,False
+Idle Std,KEEP,Numeric flow behavior available at inference; no direct identifier,0.14086313389710922,0.09545762425359951,False
+Idle Max,KEEP,Numeric flow behavior available at inference; no direct identifier,0.5823660027743077,0.3289522157368018,False
+Idle Min,KEEP,Numeric flow behavior available at inference; no direct identifier,0.562721900233266,0.35055093878596555,False

@@ -1,0 +1,34 @@
+{
+  "source_archive": "/content/drive/MyDrive/Amirlan_Abdu_DLC_Parts_ABC_results.zip",
+  "raw_dataset_rows": 2313810,
+  "split_sizes": {
+    "Train": 140000,
+    "Validation": 30000,
+    "Test": 30000
+  },
+  "capture_day_assignment": {
+    "Monday": "Train",
+    "Wednesday": "Train",
+    "Friday": "Train",
+    "Tuesday": "Validation",
+    "Thursday": "Test"
+  },
+  "seeds": [
+    42,
+    1024,
+    2026
+  ],
+  "selected_learning_rate": 0.0003,
+  "selected_weight_decay": 0.0001,
+  "cpu_threads": 2,
+  "training_device": "cpu",
+  "python": "3.13.18",
+  "torch": "2.14.1+cu130",
+  "sklearn": "1.6.1",
+  "latency_protocol": "median of ten predictions on the same 1000 validation flows, after three warmup runs",
+  "std_definition": "sample standard deviation (ddof=1) across the three MLP runs; classical models have one run, standard deviation not applicable",
+  "threshold_policy": "maximize validation F1 under 5% FPR when feasible; otherwise maximize validation F1 and flag the fallback",
+  "stress_test": "fixed 25% clock-scale measurement perturbation on the held-out Test. Approximate affine shift of already clipped standardized features; no claim of physically generated new flows. Labels, models and thresholds unchanged.",
+  "error_geometry": "standardized-space RMS distance to training class medians and nearest 10 training rows; explanatory evidence, not proof of causation",
+  "test_policy": "fixed Part A splits and Part B/C selected hyperparameters; no test-based tuning; seed 42 fixed in advance for concrete error cases"
+}

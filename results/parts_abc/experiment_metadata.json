@@ -1,0 +1,36 @@
+{
+  "topic": "Binary Network Intrusion Detection Using Deep Learning and Machine Learning",
+  "seed": 42,
+  "raw_rows": 2313810,
+  "raw_columns": 78,
+  "raw_duplicate_records": 82004,
+  "model_rows": 200000,
+  "split_sizes": {
+    "Train": 140000,
+    "Validation": 30000,
+    "Test": 30000
+  },
+  "day_to_split": {
+    "Monday": "Train",
+    "Wednesday": "Train",
+    "Friday": "Train",
+    "Tuesday": "Validation",
+    "Thursday": "Test"
+  },
+  "retained_feature_count": 65,
+  "near_constant_threshold": 0.999,
+  "model_row_cap": 200000,
+  "cpu_threads": 2,
+  "training_device": "cpu",
+  "ram_total_gb": 12.67,
+  "latency_protocol": "median of 10 CPU predictions for 1,000 validation flows after 3 warm-up passes",
+  "mlp_architecture_justification": "128-to-64 hidden bottleneck reduces parameters and compresses learned features; batch normalization stabilizes learning and dropout regularizes the model",
+  "threshold_objective": "maximize validation F1 subject to FPR <= 0.05 when feasible",
+  "python": "3.13.18",
+  "pandas": "2.2.3",
+  "sklearn": "1.6.1",
+  "torch": "2.14.1+cu130",
+  "upstream_dataset_description": "https://www.unb.ca/cic/datasets/ids-2017.html",
+  "provided_archive": "/content/drive/MyDrive/dataset/archive.zip",
+  "limitations": "Capture day/file keys available; original session identifiers and timestamps absent. Processed archive provenance is not independently verified. Fixed-seed stratified model subset for Colab compute constraints."
+}

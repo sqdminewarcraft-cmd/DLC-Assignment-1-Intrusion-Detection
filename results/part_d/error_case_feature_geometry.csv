@@ -1,0 +1,16 @@
+case,feature,case_scaled_value,train_benign_median,train_attack_median,closer_median
+Rare attack missed by MLP,ACK Flag Count,-0.6677407622337341,-0.6677407622337341,1.4975872039794922,Benign
+Rare attack missed by MLP,Idle Max,-0.4617423415184021,-0.4617423415184021,1.7001454830169678,Benign
+Rare attack missed by MLP,Fwd IAT Max,-0.47092705965042114,-0.4731414020061493,1.6808639764785767,Benign
+Rare attack missed by MLP,Flow IAT Max,-0.31807273626327515,-0.47996336221694946,1.6820694208145142,Benign
+Rare attack missed by MLP,Avg Bwd Segment Size,-0.011305676773190498,-0.49873897433280945,1.9524303674697876,Benign
+Highest-volume benign MLP false alarm,Avg Bwd Segment Size,2.1912569999694824,-0.49873897433280945,1.9524303674697876,Attack
+Highest-volume benign MLP false alarm,Bwd Packet Length Mean,2.1912569999694824,-0.49873897433280945,1.9524303674697876,Attack
+Highest-volume benign MLP false alarm,Packet Length Mean,2.0540859699249268,-0.5122805237770081,1.61688232421875,Attack
+Highest-volume benign MLP false alarm,Bwd Packet Length Max,1.824154257774353,-0.5193691849708557,1.804546594619751,Attack
+Highest-volume benign MLP false alarm,Avg Packet Size,1.8512649536132812,-0.49431636929512024,1.5790660381317139,Attack
+MLP vs Random Forest disagreement,Avg Bwd Segment Size,-0.616763174533844,-0.49873897433280945,1.9524303674697876,Benign
+MLP vs Random Forest disagreement,Bwd Packet Length Mean,-0.616763174533844,-0.49873897433280945,1.9524303674697876,Benign
+MLP vs Random Forest disagreement,Bwd Packet Length Max,-0.5589929819107056,-0.5193691849708557,1.804546594619751,Benign
+MLP vs Random Forest disagreement,Packet Length Mean,-0.6866711378097534,-0.5122805237770081,1.61688232421875,Benign
+MLP vs Random Forest disagreement,Packet Length Max,-0.5878339409828186,-0.5468433499336243,1.6926593780517578,Benign
