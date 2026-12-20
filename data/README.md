@@ -21,6 +21,6 @@ SHA-256 of the exact supplied archive:
 
 The upstream site documents the source dataset, but its raw CSV distribution is not identical to this processed archive. Exact conversion provenance was not independently verified. Use the supplied course/project copy to reproduce the notebook precisely; the raw archive is deliberately omitted from GitHub.
 
-For Colab, upload `archive.zip` to `MyDrive/dataset/`. The Part A notebook loads the Parquet members directly from the archive. No external scanning or network interaction is required.
+For Colab, upload `archive.zip` to `MyDrive/dataset/`. The complete Parts A–D notebook loads the Parquet members directly from the archive in its Part A cells. No external scanning or network interaction is required.
 
 The results archive for Parts A–C contains the already prepared model arrays and split manifest required to run Part D independently of the raw archive.

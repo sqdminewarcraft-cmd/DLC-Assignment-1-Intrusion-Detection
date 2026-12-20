@@ -6,8 +6,7 @@ Student: **Amirlan Abdu (CS 2404)**
 Instructor: Tulenov Beibarys  
 2026
 
-[![Open Parts A–C in Colab](https://img.shields.io/badge/Colab-Parts_A%E2%80%93C-F9AB00?logo=googlecolab&logoColor=white)](https://colab.research.google.com/github/sqdminewarcraft-cmd/DLC-Assignment-1-Intrusion-Detection/blob/main/notebooks/Amirlan_Abdu_DLC_Assignment_1_Parts_ABC_Clean.ipynb)
-[![Open Part D in Colab](https://img.shields.io/badge/Colab-Part_D-F9AB00?logo=googlecolab&logoColor=white)](https://colab.research.google.com/github/sqdminewarcraft-cmd/DLC-Assignment-1-Intrusion-Detection/blob/main/notebooks/Amirlan_Abdu_DLC_Assignment_1_Part_D.ipynb)
+[![Open complete notebook in Colab](https://img.shields.io/badge/Colab-Parts_A%E2%80%93D-F9AB00?logo=googlecolab&logoColor=white)](https://colab.research.google.com/github/sqdminewarcraft-cmd/DLC-Assignment-1-Intrusion-Detection/blob/main/notebooks/Amirlan_Abdu_DLC_Assignment_1_Parts_ABCD_Clean.ipynb)
 [![Report](https://img.shields.io/badge/Report-PDF-1565C0)](report/Amirlan_Abdu_DLC_Assignment_1_Report.pdf)
 
 ## 1. Project overview
@@ -70,7 +69,7 @@ The [full benchmark table](results/part_d/test_mean_std_numeric.csv), [per-seed 
 ```text
 DLC-Assignment-1-Intrusion-Detection/
 ├── data/              # Dataset source, exact archive and setup instructions
-├── notebooks/         # Executable Google Colab notebooks (Parts A–C and D)
+├── notebooks/         # Complete executed Colab notebook (Parts A–D)
 ├── report/            # Full academic PDF report with 46 screenshots
 ├── results/
 │   ├── parts_abc/      # Audit, tuning, curves and original restoration archive
@@ -81,14 +80,14 @@ DLC-Assignment-1-Intrusion-Detection/
 └── README.md
 ```
 
-The two ZIP files contain the complete original run outputs, including model arrays, checkpoints and the split manifest. Selected CSV/JSON/PNG files are also exposed individually so results can be inspected without downloading the archives. The notebooks are the submitted implementation, not a separate reimplementation in `src/`.
+The two ZIP files contain the complete original run outputs, including model arrays, checkpoints and the split manifest. Selected CSV/JSON/PNG files are also exposed individually so results can be inspected without downloading the archives. The [complete submitted notebook](notebooks/Amirlan_Abdu_DLC_Assignment_1_Parts_ABCD_Clean.ipynb) contains all 30 code cells and their saved execution outputs in chronological order, covering Parts A–D. The original Parts A–C and D result archives remain separate because the second stage restores the first archive. The utility in `src/` checks the archived outputs; it does not reimplement the notebook.
 
 ## 6. Reproduce the experiment
 
 1. Obtain the exact supplied processed archive described in [data/README.md](data/README.md). Upload `archive.zip` to `MyDrive/dataset/` in Google Drive.
-2. Open [Parts A–C](notebooks/Amirlan_Abdu_DLC_Assignment_1_Parts_ABC_Clean.ipynb) in Google Colab, connect to a CPU runtime, mount Drive and run the notebook in order.
-3. The notebook creates `Amirlan_Abdu_DLC_Parts_ABC_results.zip` in `MyDrive`. Alternatively, use the [archived original result](results/parts_abc/Amirlan_Abdu_DLC_Parts_ABC_results.zip) to reproduce Part D without rerunning Parts A–C. Only restore the project's trusted archive: its serialized model objects must not be loaded from unknown sources.
-4. Open [Part D](notebooks/Amirlan_Abdu_DLC_Assignment_1_Part_D.ipynb), mount Drive and run its cells in order. It restores the archive, validates split alignment, trains the three MLP seeds and saves the final results.
+2. Open the [complete Parts A–D notebook](notebooks/Amirlan_Abdu_DLC_Assignment_1_Parts_ABCD_Clean.ipynb) in Google Colab (or use the Colab badge above), connect to a CPU runtime, mount Drive and run cells in order. The saved outputs can also be inspected without retraining.
+3. Cells 1–21 execute Parts A–C and save `Amirlan_Abdu_DLC_Parts_ABC_results.zip` in MyDrive. Cells 22–30 restore that archive, then perform the three-seed benchmark, shift test and error analysis. The final Part D archive is saved automatically.
+4. To reproduce only Part D, place the [archived original result](results/parts_abc/Amirlan_Abdu_DLC_Parts_ABC_results.zip) in MyDrive and run cells 22–30. Only restore the project's trusted archive; its serialized model objects must not be loaded from unknown sources.
 
 Original runtime: Google Colab, Python 3.13.18, pandas 2.2.3, scikit-learn 1.6.1, PyTorch 2.14.1+cu130 (CPU execution), two CPU threads and 12.67 GB RAM. The `requirements.txt` lists project dependencies; Colab usually provides them. The exact runtime versions are recorded in the archived metadata. Scores and timing can vary with the runtime and hardware.
 
